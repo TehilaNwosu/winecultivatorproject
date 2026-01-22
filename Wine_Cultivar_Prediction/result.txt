@@ -1,0 +1,21 @@
+Accuracy: 0.9722
+Precision (weighted): 0.9744
+Recall (weighted): 0.9722
+F1-Score (weighted): 0.9723
+
+Precision (macro): 0.9744
+Recall (macro): 0.9762
+F1-Score (macro): 0.9743
+
+============================================================
+Classification Report:
+============================================================
+              precision    recall  f1-score   support
+
+  Cultivar 1       0.92      1.00      0.96        12
+  Cultivar 2       1.00      0.93      0.96        14
+  Cultivar 3       1.00      1.00      1.00        10
+
+    accuracy                           0.97        36
+   macro avg       0.97      0.98      0.97        36
+weighted avg       0.97      0.97      0.97        36
